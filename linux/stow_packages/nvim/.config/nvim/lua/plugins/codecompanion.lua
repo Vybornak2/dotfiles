@@ -60,60 +60,6 @@ return {
                             },
                         })
                     end,
-                    gemini_vertex_free = function()
-                        return require("codecompanion.adapters").extend("gemini_cli", {
-                            defaults = {
-                                auth_method = "vertex-ai",
-                            },
-                            env = {
-                                GOOGLE_GENAI_USE_VERTEXAI = "true",
-                                GOOGLE_CLOUD_PROJECT = "cmd:secret-tool lookup name gemini_project_free",
-                                GOOGLE_CLOUD_LOCATION = "europe-central2",
-                                GEMINI_MODEL = "gemini-2.5-flash",
-                            },
-                            schema = {
-                                model = { default = "gemini-2.5-flash" },
-                            },
-                        })
-                    end,
-                    gemini_vertex_chat_billing = function()
-                        return require("codecompanion.adapters").extend("gemini_cli", {
-                            defaults = {
-                                auth_method = "vertex-ai",
-                            },
-                            env = {
-                                GOOGLE_GENAI_USE_VERTEXAI = "true",
-                                GOOGLE_CLOUD_PROJECT = "cmd:secret-tool lookup name gemini_project_billing",
-                                GOOGLE_CLOUD_LOCATION = "europe-central2",
-                                GEMINI_MODEL = "gemini-2.5-pro",
-                            },
-                            schema = {
-                                model = { default = "gemini-2.5-pro" },
-                            },
-                        })
-                    end,
-                    gemini_chat_free = function()
-                        return require("codecompanion.adapters").extend("gemini", {
-                            schema = {
-                                model = { default = "gemini-2.5-flash" },
-                                auth_method = { default = "gemini-api-key" },
-                            },
-                            env = {
-                                api_key = "cmd:secret-tool lookup name gemini_api_key_free",
-                            },
-                        })
-                    end,
-                    gemini_inline_free = function()
-                        return require("codecompanion.adapters").extend("gemini", {
-                            schema = {
-                                model = { default = "gemini-2.5-flash" },
-                                auth_method = { default = "gemini-api-key" },
-                            },
-                            env = {
-                                api_key = "cmd:secret-tool lookup name gemini_api_key_free",
-                            },
-                        })
-                    end,
                 },
             },
             interactions = {
