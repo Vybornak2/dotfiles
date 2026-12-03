@@ -47,18 +47,10 @@ return {
                         })
                     end,
                     copilot_chat = function()
-                        return require("codecompanion.adapters").extend("copilot", {
-                            schema = {
-                                model = { default = "gpt-5-mini" },
-                            },
-                        })
+                        return require("codecompanion.adapters").extend("copilot", {})
                     end,
                     copilot_inline = function()
-                        return require("codecompanion.adapters").extend("copilot", {
-                            schema = {
-                                model = { default = "gpt-4.1" },
-                            },
-                        })
+                        return require("codecompanion.adapters").extend("copilot", {})
                     end,
                 },
             },
