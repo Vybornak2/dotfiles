@@ -24,6 +24,8 @@ return {
             lua = { "stylua" },
             python = { "ruff_fix", "ruff_format", "ruff_organize_imports" },
             typst = { "typstyle" },
+            json = { "prettierd", "prettier", stop_after_first = true },
+            jsonc = { "prettierd", "prettier", stop_after_first = true },
         },
 
         formatters = is_windows and {

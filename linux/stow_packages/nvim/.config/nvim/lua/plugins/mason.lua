@@ -17,6 +17,7 @@ local tools = {
         "isort",
         "stylua",
         "clang-format",
+        "prettierd",
     },
 }
 
